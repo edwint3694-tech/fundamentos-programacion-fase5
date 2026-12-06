@@ -9,8 +9,6 @@
 Problema 3: Se dispone de una matriz que contiene información de 
 inventario y reabastecimiento de artículos.
 """
-
-# R1: Matriz con al menos 5 artículos -> [Código, Nombre, Stock Actual, Stock Mínimo]
 INVENTARIO_ARTICULOS = [
     [101, "Teclado Mecánico", 4, 10],
     [102, "Mouse Inalámbrico", 15, 12],
